@@ -1,6 +1,6 @@
-# Falcon Flooring Outlook add-in
+# Falcon Outlook add-in
 
-An Outlook add-in that adds two buttons, under **Falcon Flooring** on the
+An Outlook add-in that adds two buttons, under **Falcon** on the
 ribbon, when you're reading an email:
 
 - **Create Fergus job** — opens a task pane that reads the email, has
@@ -54,7 +54,7 @@ Add-ins added in Outlook on the web also reach the new Outlook for Windows
 and Outlook for Mac on the same account, usually within minutes; the
 classic desktop apps may need a restart (see the Mac note below).
 
-Once added, open any email and you'll see **Falcon Flooring** on the ribbon
+Once added, open any email and you'll see **Falcon** on the ribbon
 with **Surface Takeoff** and **Create Fergus job** under it (in Outlook on
 the web this may sit under **Apps** or the **…** menu).
 
