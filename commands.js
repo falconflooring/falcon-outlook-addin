@@ -6,7 +6,7 @@
  * approach tried (see the project history) — and the same class of problem
  * would only get worse trying to add OAuth popups for Dropbox/OneDrive
  * picking. So the actual plan viewer, tracing, and export now live in a
- * standalone browser app (shop-star/surface-takeoffs), which a real browser tab handles
+ * standalone browser app (falconflooring/surface-takeoffs), which a real browser tab handles
  * natively with none of those restrictions.
  *
  * This file's only job is to open that app in a real browser window via
@@ -18,8 +18,8 @@
  * links found in the email body.
  */
 
-// The app itself lives in its own repo (shop-star/surface-takeoffs).
-const APP_URL = "https://shop-star.github.io/surface-takeoffs/app/index.html";
+// The app itself lives in its own repo (falconflooring/surface-takeoffs).
+const APP_URL = "https://falconflooring.github.io/surface-takeoffs/app/index.html";
 const MAX_ATTACHMENTS = 10;
 const MAX_LINKS = 10;
 
@@ -108,7 +108,7 @@ function launchApp(url, event) {
 
 // Fallback: an Office dialog. In Outlook on the web that's a real browser
 // pop-up window; it may open on the add-in's own domain, which the app
-// shares (shop-star.github.io). The command stays "running" until the
+// shares (falconflooring.github.io). The command stays "running" until the
 // window is closed, because completing it would close the window too.
 function openInDialog(url, event) {
   try {

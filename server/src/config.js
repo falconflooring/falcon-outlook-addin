@@ -30,7 +30,7 @@ export function loadConfig(env) {
   }
 
   const config = {
-    allowedOrigins: list(env.ALLOWED_ORIGINS, ["https://shop-star.github.io"]),
+    allowedOrigins: list(env.ALLOWED_ORIGINS, ["https://falconflooring.github.io"]),
     // Our own staff's email domains, so a forwarded email's forwarder isn't
     // mistaken for the customer.
     ownEmailDomains: list(env.OWN_EMAIL_DOMAINS),

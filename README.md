@@ -15,7 +15,7 @@ ribbon, when you're reading an email:
   links carried over. It uses Outlook's `openBrowserWindow` where that
   works, falls back to a browser pop-up window (Outlook on the web), and
   otherwise shows a banner with the app's address. The app itself now lives in its own repo,
-  [shop-star/surface-takeoffs](https://github.com/shop-star/surface-takeoffs);
+  [falconflooring/surface-takeoffs](https://github.com/falconflooring/surface-takeoffs);
   this repo only holds the button (`commands.js`).
 
 What's where:
@@ -34,7 +34,7 @@ What's where:
 (`manifest.xml`, `commands.*`, `assets/`, `taskpane/`, `vendor/`) to GitHub
 Pages on every push to `main`. `server/` is **not** part of that: it holds
 API keys, so it runs as a Cloudflare Worker (see below). If you fork
-this, update every `https://shop-star.github.io/falcon-outlook-addin` URL
+this, update every `https://falconflooring.github.io/falcon-outlook-addin` URL
 in `manifest.xml`.
 
 ## Sideload the add-in into Outlook (work/school account)
@@ -48,7 +48,7 @@ which has no way to add your own manifest. Use the direct link instead:
 3. Choose **My add-ins**, scroll to **Custom Addins**, remove any older
    copy of this add-in, then **Add a custom add-in → Add from file…** and
    pick `manifest.xml` (download it from
-   https://shop-star.github.io/falcon-outlook-addin/manifest.xml).
+   https://falconflooring.github.io/falcon-outlook-addin/manifest.xml).
 
 Add-ins added in Outlook on the web also reach the new Outlook for Windows
 and Outlook for Mac on the same account, usually within minutes; the
@@ -167,7 +167,7 @@ authentication), so nobody types a password into the add-in.
    e.g. "Fergus job add-in", single tenant. Note the **Application (client)
    ID** and **Directory (tenant) ID**.
 2. **Authentication → Add a platform → Single-page application**, redirect
-   URI `brk-multihub://shop-star.github.io` (the add-in's host).
+   URI `brk-multihub://falconflooring.github.io` (the add-in's host).
 3. **Expose an API →** set the Application ID URI to `api://<client-id>`,
    then **Add a scope** named `access_as_user` (who can consent: admins and
    users).

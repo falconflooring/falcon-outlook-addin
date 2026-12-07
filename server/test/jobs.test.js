@@ -229,9 +229,9 @@ test("HTTP: CORS, auth and error bodies", async () => {
   const handle = createHandler(() => ({ config, service, authenticate }));
   const call = (path, init = {}) => handle(new Request(`https://worker.test${path}`, init), {});
 
-  const pre = await call("/api/analyze", { method: "OPTIONS", headers: { Origin: "https://shop-star.github.io" } });
+  const pre = await call("/api/analyze", { method: "OPTIONS", headers: { Origin: "https://falconflooring.github.io" } });
   assert.equal(pre.status, 204);
-  assert.equal(pre.headers.get("access-control-allow-origin"), "https://shop-star.github.io");
+  assert.equal(pre.headers.get("access-control-allow-origin"), "https://falconflooring.github.io");
 
   const evil = await call("/api/analyze", { method: "OPTIONS", headers: { Origin: "https://evil.example" } });
   assert.equal(evil.headers.get("access-control-allow-origin"), null);
