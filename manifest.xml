@@ -15,13 +15,13 @@
   <DisplayName DefaultValue="Falcon Flooring" />
   <Description DefaultValue="Create a Fergus job from an email, or open the Surface Takeoff web app with its plan attachments and links." />
 
-  <!-- Hosted via GitHub Pages at https://shop-star.github.io/falcon-outlook-addin -->
-  <IconUrl DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-32.png" />
-  <HighResolutionIconUrl DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-80.png" />
-  <SupportUrl DefaultValue="https://shop-star.github.io/falcon-outlook-addin" />
+  <!-- Hosted via GitHub Pages at https://falconflooring.github.io/falcon-outlook-addin -->
+  <IconUrl DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-80.png" />
+  <SupportUrl DefaultValue="https://falconflooring.github.io/falcon-outlook-addin" />
 
   <AppDomains>
-    <AppDomain>https://shop-star.github.io</AppDomain>
+    <AppDomain>https://falconflooring.github.io</AppDomain>
   </AppDomains>
 
   <Hosts>
@@ -40,7 +40,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://shop-star.github.io/falcon-outlook-addin/taskpane/fergus.html" />
+        <SourceLocation DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/taskpane/fergus.html" />
         <RequestedHeight>250</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -110,13 +110,13 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-16.png" />
-        <bt:Image id="Icon.32x32" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-32.png" />
-        <bt:Image id="Icon.80x80" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-80.png" />
+        <bt:Image id="Icon.16x16" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-16.png" />
+        <bt:Image id="Icon.32x32" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-32.png" />
+        <bt:Image id="Icon.80x80" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-80.png" />
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Commands.Url" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/commands.html" />
-        <bt:Url id="FergusTaskpane.Url" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/taskpane/fergus.html" />
+        <bt:Url id="Commands.Url" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/commands.html" />
+        <bt:Url id="FergusTaskpane.Url" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/taskpane/fergus.html" />
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GroupLabel" DefaultValue="Falcon Flooring" />
@@ -191,13 +191,13 @@
 
       <Resources>
         <bt:Images>
-          <bt:Image id="Icon.16x16" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-16.png" />
-          <bt:Image id="Icon.32x32" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-32.png" />
-          <bt:Image id="Icon.80x80" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/assets/icon-80.png" />
+          <bt:Image id="Icon.16x16" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-16.png" />
+          <bt:Image id="Icon.32x32" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-32.png" />
+          <bt:Image id="Icon.80x80" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/assets/icon-80.png" />
         </bt:Images>
         <bt:Urls>
-          <bt:Url id="Commands.Url" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/commands.html" />
-          <bt:Url id="FergusTaskpane.Url" DefaultValue="https://shop-star.github.io/falcon-outlook-addin/taskpane/fergus.html" />
+          <bt:Url id="Commands.Url" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/commands.html" />
+          <bt:Url id="FergusTaskpane.Url" DefaultValue="https://falconflooring.github.io/falcon-outlook-addin/taskpane/fergus.html" />
         </bt:Urls>
         <bt:ShortStrings>
           <bt:String id="GroupLabel" DefaultValue="Falcon Flooring" />
